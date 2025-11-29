@@ -1,0 +1,19 @@
+{
+  "notes": [
+    {
+      "content": "React Query simplifies the communication with backend",
+      "important": false,
+      "id": "1"
+    },
+    {
+      "content": "useReducer is an alternative way for data management",
+      "important": true,
+      "id": "2"
+    },
+    {
+      "id": "ac92",
+      "content": "React query implementation",
+      "important": false
+    }
+  ]
+}
